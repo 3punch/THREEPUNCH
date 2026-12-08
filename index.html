@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no" />
+  <meta name="theme-color" content="#060712" />
+  <title>VOID//RUNNER</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <canvas id="game"></canvas>
+  <div class="grain"></div>
+  <header id="hud" class="hidden">
+    <div class="brand">VOID<span>//</span>RUNNER</div>
+    <div class="stats">
+      <div><small>SCORE</small><b id="score">000000</b></div>
+      <div><small>COMBO</small><b id="combo">x1</b></div>
+      <div><small>BEST</small><b id="best">000000</b></div>
+    </div>
+    <div class="energy"><span>HULL</span><i><em id="hp"></em></i></div>
+  </header>
+
+  <main id="menu" class="panel visible">
+    <p class="eyebrow">SYSTEM ONLINE // SECTOR 07</p>
+    <h1>VOID<br><span>RUNNER</span></h1>
+    <p class="tagline">OUTRUN THE COLLAPSE. BREAK THE SWARM.<br>ONE SHIP. ZERO SECOND CHANCES.</p>
+    <button id="play"><span>INITIATE RUN</span><kbd>SPACE</kbd></button>
+    <div class="controls">
+      <div><b>WASD</b><span>MOVE</span></div><i></i>
+      <div><b>MOUSE</b><span>AIM + FIRE</span></div><i></i>
+      <div><b>SHIFT</b><span>PHASE DASH</span></div>
+    </div>
+  </main>
+
+  <section id="upgrade" class="panel">
+    <p class="eyebrow">SIGNAL INTERCEPTED</p><h2>CHOOSE AN AUGMENT</h2>
+    <div id="cards"></div>
+  </section>
+
+  <section id="over" class="panel">
+    <p class="eyebrow danger">CONNECTION TERMINATED</p><h2>RUN ENDED</h2>
+    <div class="final"><small>FINAL SCORE</small><strong id="finalScore">0</strong><span id="newbest">PERSONAL BEST</span></div>
+    <button id="retry"><span>REBOOT SYSTEM</span><kbd>R</kbd></button>
+  </section>
+
+  <div id="dashHint">SHIFT TO PHASE DASH</div>
+  <div class="mobile-controls"><div id="stick"><i></i></div><button id="dashBtn">DASH</button></div>
+  <script src="game.js"></script>
+</body>
+</html>
