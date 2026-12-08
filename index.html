@@ -6,6 +6,7 @@
   <meta name="theme-color" content="#060712" />
   <title>VOID//RUNNER</title>
   <link rel="stylesheet" href="style.css" />
+  <link rel="stylesheet" href="enhancements.css" />
 </head>
 <body>
   <canvas id="game"></canvas>
@@ -15,9 +16,11 @@
     <div class="stats">
       <div><small>SCORE</small><b id="score">000000</b></div>
       <div><small>COMBO</small><b id="combo">x1</b></div>
+      <div><small>SECTOR</small><b id="sector">01</b></div>
       <div><small>BEST</small><b id="best">000000</b></div>
     </div>
     <div class="energy"><span>HULL</span><i><em id="hp"></em></i></div>
+    <div class="dash-meter"><span>PHASE</span><i><em id="dashCharge"></em></i></div>
   </header>
 
   <main id="menu" class="panel visible">
@@ -43,7 +46,9 @@
     <button id="retry"><span>REBOOT SYSTEM</span><kbd>R</kbd></button>
   </section>
 
-  <div id="dashHint">SHIFT TO PHASE DASH</div>
+  <div id="bossAlert"><small>ANOMALY DETECTED</small><strong>VOID WARDEN</strong></div>
+  <div id="pause"><span>II</span> SYSTEM PAUSED <small>PRESS P TO RESUME</small></div>
+  <div id="dashHint">SHIFT TO PHASE DASH · P TO PAUSE</div>
   <div class="mobile-controls"><div id="stick"><i></i></div><button id="dashBtn">DASH</button></div>
   <script src="game.js"></script>
 </body>
